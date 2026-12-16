@@ -1,14 +1,46 @@
+
 {
-    "plan1": {
-        "amount": "Rs 1,250",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=1250&cu=INR"
+  "upiId": "anilkumarmaurya2407@Okicici",
+  "payeeName": "GRID LOGICS 4U",
+  "plans": [
+    {
+      "id": "plan1",
+      "title": "Base Plan",
+      "duration": "3 Months",
+      "months": 3,
+      "tagline": "Full PDF & Excel to Tally extraction for 90 days",
+      "price": 1250,
+      "originalPrice": null,
+      "discount": "",
+      "badge": "Starter",
+      "popular": false,
+      "note": "Includes all supported bank formats & free updates"
     },
-    "plan2": {
-        "amount": "Rs 2,500",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=2500&cu=INR"
+    {
+      "id": "plan2",
+      "title": "Yearly Plan",
+      "duration": "1 Year (12 Months)",
+      "months": 12,
+      "tagline": "Most popular choice for CA firms & accountants",
+      "price": 2500,
+      "originalPrice": 5000,
+      "discount": "50% OFF",
+      "badge": "Most Popular",
+      "popular": true,
+      "note": "Save ₹2,500 • Priority bank format support"
     },
-    "plan3": {
-        "amount": "Rs 8,000",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=8000&cu=INR"
+    {
+      "id": "plan3",
+      "title": "5-Yearly Saver",
+      "duration": "5 Years (60 Months)",
+      "months": 60,
+      "tagline": "Long-term peace of mind at the lowest yearly cost",
+      "price": 8000,
+      "originalPrice": 16000,
+      "discount": "50% OFF",
+      "badge": "Best Value",
+      "popular": false,
+      "note": "Just ₹1,600/year • All future updates included"
     }
+  ]
 }
